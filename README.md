@@ -25,21 +25,21 @@ Written in PowerShell with Windows Forms. No installation required.
 ## Install
 
 Open **PowerShell**, go to the folder where you want it, and paste **one** of these.
-A `Sequence-Capture` folder is created and `Sequence-Capture.exe` is built inside it.
+A `SequenceCapture` folder is created and `SequenceCapture.exe` is built inside it.
 
 **Option A: no Git needed**
 ```powershell
-$r='https://raw.githubusercontent.com/smkhader/Sequence-Capture/main'; ni Sequence-Capture -ItemType Directory -Force | Out-Null; cd Sequence-Capture; 'Sequence-Capture.ps1','Sequence-Capture.ico','build.bat','README.md' | % { irm "$r/$_" -OutFile $_ }; .\build.bat
+$r='https://raw.githubusercontent.com/smkhader/SequenceCapture/main'; ni SequenceCapture -ItemType Directory -Force | Out-Null; cd SequenceCapture; 'SequenceCapture.ps1','SequenceCapture.ico','build.bat','README.md' | % { irm "$r/$_" -OutFile $_ }; .\build.bat
 ```
 
 **Option B: with Git (easier to update)**
 ```powershell
-git clone https://github.com/smkhader/Sequence-Capture.git; cd Sequence-Capture; .\build.bat
+git clone https://github.com/smkhader/SequenceCapture.git; cd SequenceCapture; .\build.bat
 ```
 
-Then double-click `Sequence-Capture.exe`.
+Then double-click `SequenceCapture.exe`.
 
-**Updating:** Option A, run the same command again from the same starting folder. Option B, `cd Sequence-Capture; git pull; .\build.bat`
+**Updating:** Option A, run the same command again from the same starting folder. Option B, `cd SequenceCapture; git pull; .\build.bat`
 
 The first build installs the free ps2exe tool (once only). The .exe is built on your own PC, so Windows shows no download warning.
 
@@ -48,12 +48,12 @@ The first build installs the free ps2exe tool (once only). The .exe is built on 
 ### Run the script
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\Sequence-Capture.ps1
+powershell -ExecutionPolicy Bypass -File .\SequenceCapture.ps1
 ```
 
 ### Or build an .exe
 
-Run `build.bat`. It installs the [ps2exe](https://github.com/MScholtes/PS2EXE) module the first time, then creates `Sequence-Capture.exe` using `Sequence-Capture.ico`.
+Run `build.bat`. It installs the [ps2exe](https://github.com/MScholtes/PS2EXE) module the first time, then creates `SequenceCapture.exe` using `SequenceCapture.ico`.
 
 ### Quick start
 
@@ -72,9 +72,9 @@ Files are saved to the current working folder and named like `GC-YYYYMMDD-S###C#
 
 | File | Purpose |
 |------|---------|
-| `Sequence-Capture.ps1` | The application |
-| `build.bat` | Builds `Sequence-Capture.exe` with ps2exe |
-| `Sequence-Capture.ico` | Application icon |
+| `SequenceCapture.ps1` | The application |
+| `build.bat` | Builds `SequenceCapture.exe` with ps2exe |
+| `SequenceCapture.ico` | Application icon |
 
 ## Version
 
@@ -83,4 +83,5 @@ Files are saved to the current working folder and named like `GC-YYYYMMDD-S###C#
 ## Author
 
 M. Khader ([@smkhader](https://github.com/smkhader))
+
 

@@ -2,7 +2,7 @@
 setlocal
 cd /d "%~dp0"
 
-set "NAME=Sequence-Capture"
+set "NAME=SequenceCapture"
 set "VERSION=%~1"
 if "%VERSION%"=="" set "VERSION=7.10"
 set "NOPAUSE=%~2"
@@ -36,3 +36,4 @@ exit /b 0
 echo BUILD FAILED
 if /i not "%NOPAUSE%"=="nopause" pause
 exit /b 1
+
