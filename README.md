@@ -22,6 +22,27 @@ Written in PowerShell with Windows Forms. No installation required.
 - Windows 10 or 11
 - Windows PowerShell 5.1 (built into Windows)
 
+## Install
+
+Open **PowerShell**, go to the folder where you want it, and paste **one** of these.
+A `Sequence-Capture` folder is created and `Sequence-Capture.exe` is built inside it.
+
+**Option A: no Git needed**
+```powershell
+$r='https://raw.githubusercontent.com/smkhader/Sequence-Capture/main'; ni Sequence-Capture -ItemType Directory -Force | Out-Null; cd Sequence-Capture; 'Sequence-Capture.ps1','Sequence-Capture.ico','build.bat','README.md' | % { irm "$r/$_" -OutFile $_ }; .\build.bat
+```
+
+**Option B: with Git (easier to update)**
+```powershell
+git clone https://github.com/smkhader/Sequence-Capture.git; cd Sequence-Capture; .\build.bat
+```
+
+Then double-click `Sequence-Capture.exe`.
+
+**Updating:** Option A, run the same command again from the same starting folder. Option B, `cd Sequence-Capture; git pull; .\build.bat`
+
+The first build installs the free ps2exe tool (once only). The .exe is built on your own PC, so Windows shows no download warning.
+
 ## Usage
 
 ### Run the script
@@ -62,3 +83,4 @@ Files are saved to the current working folder and named like `GC-YYYYMMDD-S###C#
 ## Author
 
 M. Khader ([@smkhader](https://github.com/smkhader))
+
